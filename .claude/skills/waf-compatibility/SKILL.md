@@ -7,7 +7,7 @@ description: Use before changing anything a browser or scheduled caller sends to
 
 IT fronts every Buffalo Static Web App with an Application Gateway WAF. The WAF was tuned
 from an inventory of what each app sends (routes, headers, cookies, content types, body
-sizes, machine callers), kept in **`docs/waf-exclusions.md`** in this repo. The company-wide
+sizes, machine callers), kept in **`docs/Punch-List-Assistant-waf-exclusions.md`** in this repo. The company-wide
 write-up with every app and the consolidated rule list is the Claude doc
 "Azure App Gateway WAF exclusions for the Buffalo apps"
 (https://claude.ai/artifact/Q6EaFGC4UZ5CtvxjKJdzMA).
@@ -47,7 +47,7 @@ No to all of them: nothing to do. Yes to any: continue.
 
 ## 3. Record it in the same PR
 
-1. Update `docs/waf-exclusions.md`: the route table, and the Part A or Part B table if a new
+1. Update `docs/Punch-List-Assistant-waf-exclusions.md`: the route table, and the Part A or Part B table if a new
    exclusion is needed. Use the same columns.
 2. Put a **WAF impact** line in the PR description: either `WAF impact: none` or the exact
    exclusion rows IT has to add, in this form:
